@@ -5,6 +5,8 @@
 
 This is a complete simple Python script to start generating AI responses with Gemini API.
 
+* **YouTube Video Link:** https://youtu.be/6a-6u4PE7z0?si=qJpxtbXIjFDZTJlF
+
 ## Get the Code & Resources:
 * **Google AI Studio (Get your API Key):** https://aistudio.google.com/
 * **Gemini API Docs - Quickstart:** https://ai.google.dev/gemini-api/docs/quickstart#python
